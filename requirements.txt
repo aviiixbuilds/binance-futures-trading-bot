@@ -1,0 +1,6 @@
+python-binance~=1.0.19   # Binance REST/WebSocket client
+typer>=0.16,<1.0         # CLI framework (>=0.16 for Click 8.2+ compatibility)
+rich~=13.7               # Coloured terminal output (used by Typer + this app)
+pydantic~=2.7            # Data validation
+pydantic-settings~=2.2   # .env-backed settings
+python-dotenv~=1.0       # .env file parsing (used by pydantic-settings)
